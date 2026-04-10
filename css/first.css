@@ -1,0 +1,24 @@
+html{
+    scroll-behavior: smooth;
+}
+
+#sector_1{
+    height: 600PX;
+    background: beige;
+}
+
+#sector_2{
+    height: 600PX;
+    background: rgb(226, 245, 220);
+}
+
+#sector_3{
+    height: 600PX;
+    background: rgb(220, 245, 243);
+}
+
+footer,
+header{
+    background-color: aquamarine;
+    height: 60px;
+}
