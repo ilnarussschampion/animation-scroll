@@ -5,9 +5,9 @@
 
 .carousel img{
     flex-direction: row;
-    /* width: 500px; */
+    width: 500px;
     animation: grow ease-in-out;
-    animation-timeline: view(inline 50% 30%);
+    animation-timeline: view(inline 50% 50%);
 }
 
 @keyframes grow{
